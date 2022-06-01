@@ -3,7 +3,7 @@ En el siguiente apartado, se mostrará la estructura del proyecto, se recuerda q
 
 Se irá recorriendo las carpetas y archivos, viendo lo que es cada una:
 
-* venv: contiene el entorno virtual creado con Python 3.7.6 y el conjunto de librerías para ejecutar el código desarrollado.
+* **venv:** contiene el entorno virtual creado con Python 3.7.6 y el conjunto de librerías para ejecutar el código desarrollado.
 
 * main.py: dicho archivo contiene el menú principal que se verá al ejecutar el proyecto, como se observa durante su ejecución permite ejecutar cada una de las funcionalidades en dos idiomas distintos inglés y español, además de permitir hacer un testeo antes de ejecutar estas funcionalidades.
 
