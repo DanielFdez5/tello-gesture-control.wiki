@@ -3,21 +3,21 @@ En el siguiente apartado, se mostrará la estructura del proyecto, se recuerda q
 
 Se irá recorriendo las carpetas y archivos, viendo lo que es cada una:
 
-*** venv: **contiene el entorno virtual creado con Python 3.7.6 y el conjunto de librerías para ejecutar el código desarrollado.
+* venv: contiene el entorno virtual creado con Python 3.7.6 y el conjunto de librerías para ejecutar el código desarrollado.
 
-*** main.py: **dicho archivo contiene el menú principal que se verá al ejecutar el proyecto, como se observa durante su ejecución permite ejecutar cada una de las funcionalidades en dos idiomas distintos inglés y español, además de permitir hacer un testeo antes de ejecutar estas funcionalidades.
+* main.py: dicho archivo contiene el menú principal que se verá al ejecutar el proyecto, como se observa durante su ejecución permite ejecutar cada una de las funcionalidades en dos idiomas distintos inglés y español, además de permitir hacer un testeo antes de ejecutar estas funcionalidades.
 
-*** Tested: **dicha carpeta contiene los siguientes archivos: FlyingDemo, ImageDemo y TestedConnection. Estos archivos, son los encargados de testear que el dron funcione correctamente realizando pruebas de vuelo, imagen y conexión.
+* Tested: dicha carpeta contiene los siguientes archivos: FlyingDemo, ImageDemo y TestedConnection. Estos archivos, son los encargados de testear que el dron funcione correctamente realizando pruebas de vuelo, imagen y conexión.
 
-*** KeyboardControl: **la siguiente carpeta contiene la funcionalidad que permite al usuario controlar al dron desde el puesto en tierra, para ello son necesarios los siguientes archivos: KeyboardControl y KeyPressModule. Donde KeyPressModule es el encargado de reconocer la tecla que se presiona y desde KeyboardControl se asocia a las teclas un movimiento a realizar. Además de estos archivos, dentro de la carpeta se encuentra otra llamada saved, en dicha carpeta se guardan las fotos que se toman desde el dron en esta funcionalidad.
+* KeyboardControl: la siguiente carpeta contiene la funcionalidad que permite al usuario controlar al dron desde el puesto en tierra, para ello son necesarios los siguientes archivos: KeyboardControl y KeyPressModule. Donde KeyPressModule es el encargado de reconocer la tecla que se presiona y desde KeyboardControl se asocia a las teclas un movimiento a realizar. Además de estos archivos, dentro de la carpeta se encuentra otra llamada saved, en dicha carpeta se guardan las fotos que se toman desde el dron en esta funcionalidad.
 
-*** HandGestures: **dicha carpeta contiene la funcionalidad que permite al usuario controlar el dron mediante gestos realizados con la mano y sus articulaciones, para ello es necesario el archivo llamado HandGestureResult. Además del archivo mencionado, dentro de la carpeta se puede encontrar otra llamada saved, esta carpeta es la contenedora de las fotos que son tomadas desde el dron utilizando la funcionalidad.
+* HandGestures: dicha carpeta contiene la funcionalidad que permite al usuario controlar el dron mediante gestos realizados con la mano y sus articulaciones, para ello es necesario el archivo llamado HandGestureResult. Además del archivo mencionado, dentro de la carpeta se puede encontrar otra llamada saved, esta carpeta es la contenedora de las fotos que son tomadas desde el dron utilizando la funcionalidad.
 
-*** FaceFollowing: **esta carpeta contiene la funcionalidad que permite al usuario utilizar la funcionalidad de seguimiento facial, para ello es necesario el archivo llamado FaceFollowingResult.
+* FaceFollowing: esta carpeta contiene la funcionalidad que permite al usuario utilizar la funcionalidad de seguimiento facial, para ello es necesario el archivo llamado FaceFollowingResult.
 
-*** BodyGestureDetection: **dicha carpeta contiene la funcionalidad que permite al usuario controlar el dron mediante gestos realizados con el cuerpo además del seguimiento corporal, para ello es necesario el archivo llamado BodyGestureDetectionResult. Además de dicho archivo, dentro de la carpeta se puede encontrar otra llamada saved, esta carpeta contiene las fotos que son tomadas desde el dron utilizando la funcionalidad.
+* BodyGestureDetection: dicha carpeta contiene la funcionalidad que permite al usuario controlar el dron mediante gestos realizados con el cuerpo además del seguimiento corporal, para ello es necesario el archivo llamado BodyGestureDetectionResult. Además de dicho archivo, dentro de la carpeta se puede encontrar otra llamada saved, esta carpeta contiene las fotos que son tomadas desde el dron utilizando la funcionalidad.
 
-*** TestForDevelopmentHand, TestForDevelopmentFace y TestForDevelopmentBody: **las siguientes carpetas contienen las pruebas realizadas con la aeronave y la cámara del equipo, además de archivos fundamentales usadas como base para el desarrollo total de las funcionalidades.
+* TestForDevelopmentHand, TestForDevelopmentFace y TestForDevelopmentBody: las siguientes carpetas contienen las pruebas realizadas con la aeronave y la cámara del equipo, además de archivos fundamentales usadas como base para el desarrollo total de las funcionalidades.
  
 # Explicación del uso del proyecto
 Para ejecutar el proyecto, se debe descargar o importar el código del proyecto, tras esto, hay que situarse el archivo main.py y ejecutarlo (Ctrl + Mayus + F10 o si se hace clic derecho sobre al archivo y dentro de las opciones Run “main”). 
